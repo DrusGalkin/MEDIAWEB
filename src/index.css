@@ -42,16 +42,3 @@ html, body {
         transform: scale(1) rotate(0deg);
     }
 }
-
-@keyframes infinite-scroll {
-    from {
-        transform: translateX(0);
-    }
-    to {
-        transform: translateX(-50%);
-    }
-}
-
-.animate-infinite-scroll {
-    animation: infinite-scroll 20s linear infinite;
-}

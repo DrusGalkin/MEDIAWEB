@@ -1,13 +1,13 @@
-import Button from "../ui/button.jsx";
-import RoundInRound from "../ui/round-in-round.jsx";
+import Button from "../../ui/button.jsx";
+import RoundInRound from "../../ui/round-in-round.jsx";
 import {Fade} from "react-awesome-reveal";
 
-export default function MainBlock() {
+export default function MainBlockMobile() {
     return (
-        <div className='w-full montserrat relative h-screen  flex justify-between text-[#2A2367]'>
+        <div className='w-full montserrat items-center relative  h-auto   flex justify-between text-[#2A2367]'>
 
             <Fade>
-                <div className='flex flex-col w-full max-w-[900px]'>
+                <div className='flex flex-col top-1/5 absolute w-full max-w-[900px]'>
                     <h1 className='montserrat  font-bold text-[30px]'>
                         Разработка ваших идей <br/> <span className='text-[#6B5AF9]'>в гломабольной сети</span>
                     </h1>
@@ -37,9 +37,10 @@ export default function MainBlock() {
             </Fade>
 
 
-            <div className='absolute right-0 z-[-10] -top-[200px]'>
+            <div className=' h-[400px] relative right-0 z-[-20] -top-[200px]'>
                 <RoundInRound/>
             </div>
+
         </div>
     )
 }

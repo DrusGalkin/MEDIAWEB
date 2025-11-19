@@ -73,7 +73,7 @@ export default function HeaderDesktop(){
 
                         <div>
                             <h1 className='montserrat font-bold text-[#2A2367] text-[36px]'>
-                                +7 909 333 19 04
+                                +7 (909) 333 19 04
                             </h1>
                         </div>
 
