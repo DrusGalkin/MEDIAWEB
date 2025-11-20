@@ -3,7 +3,7 @@ import {Fade} from "react-awesome-reveal";
 
 export default function RoundInRound() {
     return (
-        <div className='relative '>
+        <div className='relative overflow-hidden '>
             <div className='animate-pulse flex justify-center items-center '>
                 <div className='
                 w-[900px] h-[900px] border-gray-400 rounded-full

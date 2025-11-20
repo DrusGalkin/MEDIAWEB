@@ -23,7 +23,7 @@ export default function MainBlock() {
         ?
             'animate-bounce transition-all mt-[10vh] hover:scale-125 cursor-pointer absolute  left-[45%]'
         :
-            'animate-bounce transition-all mt-[20vh] hover:scale-125 cursor-pointer absolute  left-[45%]'
+            'animate-bounce transition-all mt-[25vh] hover:scale-125 cursor-pointer absolute  left-[45%]'
 
     return (
         <div className='w-full relative '>

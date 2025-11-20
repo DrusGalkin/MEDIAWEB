@@ -1,5 +1,5 @@
-import Button from "../../ui/button.jsx";
-import RoundInRound from "../../ui/round-in-round.jsx";
+import Button from "../../../ui/button.jsx";
+import RoundInRound from "../../../ui/round-in-round.jsx";
 import {Fade} from "react-awesome-reveal";
 
 export default function MainBlockDesktop() {
@@ -12,21 +12,19 @@ export default function MainBlockDesktop() {
                         Разработка ваших идей <br/> <span className='text-[#6B5AF9]'>в гломабольной сети</span>
                     </h1>
 
-                    <br/>
-                    <br/>
 
-                    <p className='w-full'>
+                    <p className='w-full mb-[40px] mt-[30px]'>
                         Разработаем интернет-магазин за 30 дней с уникальным дизайном и <br/>
                         продуманной структурой <span className='text-[#6B5AF9] font-bold'>который выделит вас на фоне конкурентов</span>
                     </p>
 
-                    <br/>
-                    <br/>
 
-                    <div className='w-full max-w-[250px]'>
+                    <div className='w-full mb-[20px] max-w-[250px]'>
                         <Button text={"Узнать стоимость"}/>
                     </div>
-                    <br/>
+
+
+
                     <p className='text-[13px]'>
                     <span className='text-[#6B5AF9] font-bold'>Оставьте заявку и получите бесплатную консультацию от <br/>
                     специалиста, полный расчет стоимости разработки и бонус: <br/></span>
@@ -37,7 +35,7 @@ export default function MainBlockDesktop() {
             </Fade>
 
 
-            <div className=' h-[400px] relative right-0 z-[-20] -top-[200px]'>
+            <div className=' h-[400px]  relative right-0 z-[-20] -top-[200px]'>
                 <RoundInRound/>
             </div>
 
